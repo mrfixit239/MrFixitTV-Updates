@@ -1,12 +1,12 @@
 {
-  "forceUpdate": false,
-  "releaseNotes": "Optional update. Retains automatic installer cleanup and the approved Movies carousel and trailer playback improvements. Adds independent green sidebar indicators for enabled MF PiP and MF eBooks access.",
-  "sha256Checksum": "109EAC7E03DD85E765D8A800F831087AFB82460F56EA3702B97457F8FC5ED62B",
-  "latestVersionCode": 410,
-  "buildNumber": 410,
+  "latestVersionCode": 418,
+  "latestVersionName": "1.0.417",
+  "buildNumber": 418,
   "updateAvailable": true,
-  "latestVersionName": "1.0.409",
-  "apkUrl": "https://github.com/mrfixit239/MrFixitTV-Updates/releases/download/v1.0.409/MrFixitTV-1.0.409.apk",
-  "apkSizeBytes": 130731610,
+  "forceUpdate": false,
+  "releaseNotes": "Improves Live TV Picture-in-Picture channel selection and adds current programming and local start and end times. This is an optional update.",
+  "apkUrl": "https://github.com/mrfixit239/MrFixitTV-Updates/releases/download/v1.0.417/MrFixitTV-1.0.417.apk",
+  "sha256Checksum": "E6F64328D25369C5DCC11289A6DA8583F579535284C7FDFF7E1F99882C0D1E01",
+  "apkSizeBytes": 130764378,
   "minSupportedSdk": 23
 }
